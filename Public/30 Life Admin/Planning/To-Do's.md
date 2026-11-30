@@ -10,3 +10,4 @@ updated: 2026-11-23
 + [ ] Convert CD's to mp4's
 + [ ] Plan credit cards -- make a page on this
 + [ ] Track spending behaviors
++ [ ] AT&T Active Armor setup
