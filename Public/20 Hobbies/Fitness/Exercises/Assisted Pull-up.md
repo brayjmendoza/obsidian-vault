@@ -1,14 +1,14 @@
 ---
 type: exercise
 created: 2026-11-08
-updated: 2026-11-11
+updated: 2026-11-30
 muscle_groups:
   - lats
   - biceps
 equipment:
   - pull-up-bar
   - bands
-last_performed: 2026-11-09
+last_performed: 2026-11-30
 ---
 # Last Time
 

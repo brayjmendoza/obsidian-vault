@@ -1,13 +1,13 @@
 ---
 type: exercise
 created: 2026-11-08
-updated: 2026-11-11
+updated: 2026-11-30
 muscle_groups:
   - chest
   - triceps
   - shoulders
   - core
-last_performed: 2026-11-09
+last_performed: 2026-11-30
 ---
 # Last Time
 

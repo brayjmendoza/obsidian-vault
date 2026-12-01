@@ -1,9 +1,10 @@
 ---
 type: exercise
 created: 2026-11-08
-updated: 2026-11-11
+updated: 2026-11-30
 muscle_groups:
   - shoulders
+last_performed: 2026-11-25
 ---
 # Last Time
 
