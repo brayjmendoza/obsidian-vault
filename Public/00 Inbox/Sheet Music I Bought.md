@@ -1,7 +1,7 @@
 ---
 type: scratch
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-07
 tags:
   - inbox
 ---
@@ -10,13 +10,14 @@ Liszt
 + Liebestraum
 + 3 concert etudes (the one with un sospiro)
 + Dante sonata
++ Mephisto waltz
 
 Glinka
-+ The Lark
++ ~~The Lark~~
 
 Chopin
-+ Preludes
-+ Scherzi
++ ~~Preludes~~
++ ~~Scherzi~~
 
 Rachmaninoff
 + 6 moments
