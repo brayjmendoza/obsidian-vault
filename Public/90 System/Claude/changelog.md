@@ -151,3 +151,5 @@
 - 2026-11-24 14:14 · vault-conventions · created [[Haskell Style Guide]] in `50 References/Haskell/`, a bookmark for Kowainik's style guide modeled on [[Hoogle]]
 - 2026-11-24 14:45 · vault-conventions · renamed every concept's Example section to Examples (103 notes), with a descriptive H2 per example (146 in all). Pointed 14 `#Example` links in concepts and [[Arith]] at the example's own H2. Updated [[Concept Template]] and [[STYLE]] (1.2), and proposed matching changes to ingest-source and quiz-me. Local copies updated
 - 2026-11-24 14:52 · vault-conventions · changed every c++ code-block fence to cpp (95 fences in 45 notes: 34 concepts in 40 Knowledge/Concepts, 6 references in 50 References/C++, 5 archived CS70 notes)
+- 2026-12-12 09:50 · manual · Trimmed the Key Ideas of [[Data Structures & Program Development (HMC CS70)]] to high-level ideas only (59 bullets → 40), leaving syntax and mechanics to the concepts and references
+- 2026-12-12 09:55 · vault-conventions · Proposed ingest-source keeping a source note's Key Ideas to high-level ideas (no syntax, formulas, or mechanics, and no bullets for references). Local copy updated

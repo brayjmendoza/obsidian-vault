@@ -1,7 +1,7 @@
 ---
 type: map
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-12
 field: computer-science
 ---
 ↑ [[Computer Science]]
@@ -15,3 +15,7 @@ field: computer-science
 # Testing
 
 1. [[Black-Box Testing]] — testing through the public interface, so the tests hold for any correct implementation
+
+# Python Packaging
+
+1. [[uv]] — a package and project manager that locks a project's dependencies and keeps its virtual environment in step with the lock

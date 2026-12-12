@@ -1,7 +1,7 @@
 ---
 type: map
 created: 2026-11-07
-updated: 2026-11-23
+updated: 2026-12-12
 field: computer-science
 ---
 # Subfields
@@ -13,10 +13,6 @@ field: computer-science
 # Data Representation
 
 1. [[Floating-Point Arithmetic]] — real numbers as a significand times a power of two, and why they round
-
-# Python Packaging
-
-1. [[uv]] — a package and project manager that locks a project's dependencies and keeps its virtual environment in step with the lock
 
 # Unmapped Concepts
 

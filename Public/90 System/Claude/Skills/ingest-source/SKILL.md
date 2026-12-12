@@ -73,7 +73,7 @@ In `50 References/<Topic>/`, with `type: reference` and a `topic`. They use the 
 Where, how it's named, and its properties come from INGEST.md for the kind of source, checked against `structure-schema.yaml`'s `filenames`. Following Source Body:
 
 - **Summary:** what the source covers, in the third person. Written on the first unit, and extended only when a unit changes the picture.
-- **Key Ideas:** a section per unit when the source has units. Each idea is a sentence linking its concept. When the source's term differs from the concept's title, give the source's term first and the general one in parentheses (e.g., "A data type (in general, an [[Algebraic Data Type|algebraic data type]])…").
+- **Key Ideas:** a section per unit when the source has units. Each bullet is one high-level idea: a sentence that states a general concept or principle and links its concept (e.g., "[[Abstraction]] turns repeated code into a parameterized expression"). Syntax, keywords, commands, formulas, specific numbers, and how an operation works step by step stay in the concept and reference notes, not here (e.g., no bullet for C++'s `auto` or `const`, or for a heap's index arithmetic). Merge closely related concepts into one bullet (e.g., constructors and destructors) rather than giving each detail its own, and don't give a reference its own bullet. When the source's term differs from the concept's title, give the source's term first and the general one in parentheses (e.g., "A data type (in general, an [[Algebraic Data Type|algebraic data type]])…").
 - **Open Questions and Quotes:** empty unless something adds value. Quotes are under 15 words, with a page, slide, or section.
 
 ### Map

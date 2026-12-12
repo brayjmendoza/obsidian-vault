@@ -1,7 +1,7 @@
 ---
 type: course
 created: 2026-11-11
-updated: 2026-11-16
+updated: 2026-12-12
 authors:
   - Ben Wiedermann
 year: 2024
@@ -92,10 +92,7 @@ The course's running theme is [[Abstraction]]. It starts with functions as param
 - Encoding sets as functions turns Russell's paradox into an expression with no normal form (see [[Russell's Paradox]]).
 - The Y combinator repeats a function forever, which gives anonymous functions recursion by finding a fixed point (in general, a [[Fixed-Point Combinator|fixed-point combinator]]).
 
-# Open Questions
-
-
-## Quotes
+# Quotes
 
 > "Abstraction is the essence of CS 131." (Functional Programming, slide 15)
 

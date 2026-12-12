@@ -1,7 +1,7 @@
 ---
 type: scratch
 created: 2026-11-27
-updated: 2026-12-07
+updated: 2026-12-12
 tags:
   - inbox
 ---
@@ -20,12 +20,12 @@ Chopin
 + ~~Scherzi~~
 
 Rachmaninoff
-+ 6 moments
-+ Preludes
++ ~~6 moments~~
++ ~~Preludes~~
 
 Debussy
 + Suite bergamasque
 + Arabesques
 
 Saint-Saens
-+ Piano concert no 2
++ ~~Piano concert no 2~~
