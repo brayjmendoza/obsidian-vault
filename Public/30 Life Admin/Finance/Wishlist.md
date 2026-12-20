@@ -1,14 +1,11 @@
 ---
 type: plan
 created: 2026-11-23
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 | Item                                   | Cost        | Notes                                  |
 | -------------------------------------- | ----------- | -------------------------------------- |
-| iPad case                              |             |                                        |
-| Page turner pedal                      | $60         |                                        |
-| Single wire holder thingys             |             |                                        |
 | Apple TV 4K                            | $300        |                                        |
 | Ethernet cables, 5-port gigabit switch | $30         | For homelabbing, might not need now    |
 | NAS                                    | ~$600       | Will need SFP+ switch or something     |
