@@ -42,6 +42,7 @@ claude: read-only
 
 + Become a good cook
 + Be advanced in chess
++ Be advanced in Geoguessr
 + Advanced homelab
 	+ Locally hosted LLM
 + Some sort of social media presence with the hobbies I've pursued? (composition, homelabbing)
