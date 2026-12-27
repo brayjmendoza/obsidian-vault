@@ -1,7 +1,7 @@
 ---
 type: map
 created: 2026-11-07
-updated: 2026-12-12
+updated: 2026-12-26
 field: computer-science
 ---
 # Subfields
@@ -13,6 +13,7 @@ field: computer-science
 # Data Representation
 
 1. [[Floating-Point Arithmetic]] — real numbers as a significand times a power of two, and why they round
+
 
 # Unmapped Concepts
 
